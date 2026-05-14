@@ -1,0 +1,12 @@
+# .claudesignore
+node_modules/
+dist/
+build/
+.git/
+*.svg
+package-lock.json
+yarn.lock
+*.log
+.venv/
+venv/
+__pycache__/
